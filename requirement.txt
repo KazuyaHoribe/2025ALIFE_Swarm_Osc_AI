@@ -1,0 +1,16 @@
+# Core numerical & JIT
+jax[cpu]>=0.4.28
+
+# Array & plotting
+numpy>=1.24
+matplotlib>=3.7
+
+# Phase-diagram utilities
+imageio>=2.34
+imageio-ffmpeg>=0.4
+
+# Progress bars
+tqdm>=4.66
+
+# Flax for dataclass utilities used in swarm_osc_ai_jax.py
+flax>=0.8
